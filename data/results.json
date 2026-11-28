@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:23:14.004251+00:00",
+  "updatedAt": "2026-11-28T22:35:16.428653+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -32,28 +32,28 @@
         },
         {
           "position": 3,
+          "team": "MORLAIX PLOUGONVEN HB 1",
+          "points": 13,
+          "played": 5,
+          "club": false
+        },
+        {
+          "position": 4,
           "team": "BAIE D'ARMOR HB - SF1",
           "points": 12,
           "played": 5,
           "club": false
         },
         {
-          "position": 4,
-          "team": "MORLAIX PLOUGONVEN HB 1",
-          "points": 10,
-          "played": 4,
-          "club": false
-        },
-        {
           "position": 5,
-          "team": "ALS PLOUAGAT 3",
-          "points": 9,
-          "played": 5,
+          "team": "PLOUDIRY SIZUN HB 2",
+          "points": 10,
+          "played": 6,
           "club": false
         },
         {
           "position": 6,
-          "team": "PLOUDIRY SIZUN HB 2",
+          "team": "ALS PLOUAGAT 3",
           "points": 9,
           "played": 5,
           "club": false
@@ -219,23 +219,23 @@
         },
         {
           "position": 4,
-          "team": "U11 MIXTE CAVAN HBC",
+          "team": "U11M TER GUINGAMP / PLOUISY HB",
           "points": 5,
           "played": 3,
           "club": false
         },
         {
           "position": 5,
-          "team": "U11M TER GUINGAMP / PLOUISY HB",
-          "points": 2,
-          "played": 2,
+          "team": "U11 MIXTE CAVAN HBC",
+          "points": 5,
+          "played": 3,
           "club": false
         },
         {
           "position": 6,
           "team": "PLOUFRAGAN HANDBALL",
-          "points": 2,
-          "played": 2,
+          "points": 3,
+          "played": 3,
           "club": true
         }
       ],
@@ -328,30 +328,30 @@
         },
         {
           "position": 2,
-          "team": "U15F TER - ENT DU TREGOR HB 1",
+          "team": "U15F TER - PLOUISY - GUINGAMP HB",
           "points": 6,
           "played": 2,
           "club": false
         },
         {
           "position": 3,
+          "team": "U15F TER - ENT DU TREGOR HB 1",
+          "points": 6,
+          "played": 2,
+          "club": false
+        },
+        {
+          "position": 4,
           "team": "USMB LOUARGAT",
           "points": 4,
           "played": 2,
           "club": false
         },
         {
-          "position": 4,
+          "position": 5,
           "team": "BAIE D'ARMOR HB - 15F2",
           "points": 4,
           "played": 2,
-          "club": false
-        },
-        {
-          "position": 5,
-          "team": "U15F TER - PLOUISY - GUINGAMP HB",
-          "points": 3,
-          "played": 1,
           "club": false
         },
         {
@@ -371,8 +371,8 @@
         {
           "position": 8,
           "team": "PLOUFRAGAN HANDBALL",
-          "points": 1,
-          "played": 1,
+          "points": 2,
+          "played": 2,
           "club": true
         }
       ],
@@ -412,27 +412,27 @@
         {
           "position": 1,
           "team": "+16M TER EMERAUDE 2 DOL",
-          "points": 21,
-          "played": 7,
+          "points": 24,
+          "played": 8,
           "club": false
         },
         {
           "position": 2,
+          "team": "AL CANCALE",
+          "points": 18,
+          "played": 8,
+          "club": false
+        },
+        {
+          "position": 3,
           "team": "Pays de dinan handball club",
           "points": 17,
           "played": 7,
           "club": false
         },
         {
-          "position": 3,
-          "team": "PLOEUC HAND",
-          "points": 17,
-          "played": 7,
-          "club": false
-        },
-        {
           "position": 4,
-          "team": "AL CANCALE",
+          "team": "PLOEUC HAND",
           "points": 17,
           "played": 7,
           "club": false
@@ -440,44 +440,44 @@
         {
           "position": 5,
           "team": "SC Mevennais handball",
-          "points": 15,
-          "played": 7,
+          "points": 16,
+          "played": 8,
           "club": false
         },
         {
           "position": 6,
+          "team": "Tinteniac Combourg HBC 2",
+          "points": 14,
+          "played": 8,
+          "club": false
+        },
+        {
+          "position": 7,
           "team": "HANDBALL BEAUSSAIS RANCE FREMUR 1",
           "points": 13,
           "played": 7,
           "club": false
         },
         {
-          "position": 7,
+          "position": 8,
           "team": "CSAL PAIMPOL HB1",
           "points": 13,
           "played": 7,
           "club": false
         },
         {
-          "position": 8,
+          "position": 9,
           "team": "HBC HENANSAL ERQUY 1",
           "points": 13,
           "played": 7,
           "club": false
         },
         {
-          "position": 9,
+          "position": 10,
           "team": "PLOUFRAGAN HANDBALL",
           "points": 12,
           "played": 7,
           "club": true
-        },
-        {
-          "position": 10,
-          "team": "Tinteniac Combourg HBC 2",
-          "points": 11,
-          "played": 7,
-          "club": false
         },
         {
           "position": 11,
@@ -519,78 +519,78 @@
         {
           "position": 2,
           "team": "GUINGAMP HANDBALL 3",
-          "points": 18,
-          "played": 7,
+          "points": 21,
+          "played": 8,
           "club": false
         },
         {
           "position": 3,
+          "team": "PLOEUC HAND 2",
+          "points": 18,
+          "played": 8,
+          "club": false
+        },
+        {
+          "position": 4,
           "team": "HB.PELEMOIS",
           "points": 17,
           "played": 7,
           "club": false
         },
         {
-          "position": 4,
-          "team": "PLOEUC HAND 2",
+          "position": 5,
+          "team": "USMB LOUARGAT",
           "points": 15,
-          "played": 7,
+          "played": 8,
           "club": false
         },
         {
-          "position": 5,
-          "team": "PLOUFRAGAN HANDBALL",
-          "points": 14,
-          "played": 7,
-          "club": true
-        },
-        {
           "position": 6,
-          "team": "USMB LOUARGAT",
-          "points": 13,
-          "played": 7,
+          "team": "MENE MERDRIGNAC HANDBALL 1",
+          "points": 15,
+          "played": 8,
           "club": false
         },
         {
           "position": 7,
-          "team": "MENE MERDRIGNAC HANDBALL 1",
-          "points": 13,
-          "played": 7,
-          "club": false
+          "team": "PLOUFRAGAN HANDBALL",
+          "points": 15,
+          "played": 8,
+          "club": true
         },
         {
           "position": 8,
+          "team": "+16M TER ENTENTE COTE DE GRANIT ROSE 2",
+          "points": 13,
+          "played": 8,
+          "club": false
+        },
+        {
+          "position": 9,
           "team": "BAIE D'ARMOR HB - SG3",
           "points": 11,
           "played": 7,
           "club": false
         },
         {
-          "position": 9,
+          "position": 10,
           "team": "Henansal-Erquy SM 2",
           "points": 11,
           "played": 7,
           "club": false
         },
         {
-          "position": 10,
-          "team": "+16M TER ENTENTE COTE DE GRANIT ROSE 2",
-          "points": 10,
-          "played": 7,
-          "club": false
-        },
-        {
           "position": 11,
           "team": "+16M TER ENTENTE DU TREGOR HB (D2)",
-          "points": 9,
-          "played": 7,
+          "points": 10,
+          "played": 8,
           "club": false
         },
         {
           "position": 12,
           "team": "AL VX MARCHE PLOUARET HB",
-          "points": 9,
-          "played": 7,
+          "points": 10,
+          "played": 8,
           "club": false
         }
       ],
@@ -1254,10 +1254,10 @@
       "away": "GUINGAMP HANDBALL 3",
       "homeTeamId": "1815560",
       "awayTeamId": "1815559",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 23,
+      "awayScore": 39,
       "clubSide": "home",
-      "played": false,
+      "played": true,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-2eme-division-territoriale-mas-p-12-30530/poule-192928/rencontre-2681071/"
     },
     {
@@ -1269,10 +1269,10 @@
       "away": "PLOUFRAGAN HANDBALL",
       "homeTeamId": "1851418",
       "awayTeamId": "1851411",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 29,
+      "awayScore": 16,
       "clubSide": "away",
-      "played": false,
+      "played": true,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199634/rencontre-2773806/",
       "venue": {
         "name": "SOS",
@@ -1293,10 +1293,10 @@
       "away": "PLOUFRAGAN HANDBALL",
       "homeTeamId": "1850043",
       "awayTeamId": "1850045",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 50,
+      "awayScore": 12,
       "clubSide": "away",
-      "played": false,
+      "played": true,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200024/rencontre-2772748/",
       "venue": {
         "name": "SALLE CORVAISIER",
