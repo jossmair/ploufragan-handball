@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:35:16.428653+00:00",
+  "updatedAt": "2026-11-29T07:28:08.991935+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -18,14 +18,14 @@
       "standings": [
         {
           "position": 1,
-          "team": "PSM HANDBALL",
-          "points": 14,
-          "played": 5,
+          "team": "GOELO HBC",
+          "points": 17,
+          "played": 6,
           "club": false
         },
         {
           "position": 2,
-          "team": "GOELO HBC",
+          "team": "PSM HANDBALL",
           "points": 14,
           "played": 5,
           "club": false
@@ -67,17 +67,17 @@
         },
         {
           "position": 8,
+          "team": "PLOUFRAGAN HANDBALL",
+          "points": 8,
+          "played": 6,
+          "club": true
+        },
+        {
+          "position": 9,
           "team": "ENTENTE BRO LEON 4",
           "points": 7,
           "played": 5,
           "club": false
-        },
-        {
-          "position": 9,
-          "team": "PLOUFRAGAN HANDBALL",
-          "points": 7,
-          "played": 5,
-          "club": true
         },
         {
           "position": 10,
@@ -418,16 +418,16 @@
         },
         {
           "position": 2,
-          "team": "AL CANCALE",
-          "points": 18,
+          "team": "Pays de dinan handball club",
+          "points": 20,
           "played": 8,
           "club": false
         },
         {
           "position": 3,
-          "team": "Pays de dinan handball club",
-          "points": 17,
-          "played": 7,
+          "team": "AL CANCALE",
+          "points": 18,
+          "played": 8,
           "club": false
         },
         {
@@ -489,8 +489,8 @@
         {
           "position": 12,
           "team": "LEHON DINAN COM HB 1",
-          "points": 4,
-          "played": 7,
+          "points": 5,
+          "played": 8,
           "club": false
         }
       ],
@@ -512,8 +512,8 @@
         {
           "position": 1,
           "team": "BAIE D'ARMOR HB - SG2",
-          "points": 21,
-          "played": 7,
+          "points": 24,
+          "played": 8,
           "club": false
         },
         {
@@ -525,16 +525,16 @@
         },
         {
           "position": 3,
-          "team": "PLOEUC HAND 2",
+          "team": "HB.PELEMOIS",
           "points": 18,
           "played": 8,
           "club": false
         },
         {
           "position": 4,
-          "team": "HB.PELEMOIS",
-          "points": 17,
-          "played": 7,
+          "team": "PLOEUC HAND 2",
+          "points": 18,
+          "played": 8,
           "club": false
         },
         {
@@ -1239,10 +1239,10 @@
       "away": "GOELO HBC",
       "homeTeamId": "1815412",
       "awayTeamId": "1815408",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 17,
+      "awayScore": 30,
       "clubSide": "home",
-      "played": false,
+      "played": true,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-1ere-division-territoriale-feminine-p-10-30525/poule-190429/rencontre-2625963/"
     },
     {
