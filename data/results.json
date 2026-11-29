@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:57:01.185242+00:00",
+  "updatedAt": "2026-11-29T21:16:26.321085+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -26,21 +26,21 @@
         {
           "position": 2,
           "team": "PSM HANDBALL",
-          "points": 14,
-          "played": 5,
+          "points": 16,
+          "played": 6,
           "club": false
         },
         {
           "position": 3,
-          "team": "MORLAIX PLOUGONVEN HB 1",
-          "points": 13,
-          "played": 5,
+          "team": "BAIE D'ARMOR HB - SF1",
+          "points": 14,
+          "played": 6,
           "club": false
         },
         {
           "position": 4,
-          "team": "BAIE D'ARMOR HB - SF1",
-          "points": 12,
+          "team": "MORLAIX PLOUGONVEN HB 1",
+          "points": 13,
           "played": 5,
           "club": false
         },
@@ -439,44 +439,44 @@
         },
         {
           "position": 5,
-          "team": "SC Mevennais handball",
+          "team": "HBC HENANSAL ERQUY 1",
           "points": 16,
           "played": 8,
           "club": false
         },
         {
           "position": 6,
+          "team": "SC Mevennais handball",
+          "points": 16,
+          "played": 8,
+          "club": false
+        },
+        {
+          "position": 7,
           "team": "PLOUFRAGAN HANDBALL",
           "points": 15,
           "played": 8,
           "club": true
         },
         {
-          "position": 7,
+          "position": 8,
           "team": "HANDBALL BEAUSSAIS RANCE FREMUR 1",
           "points": 14,
           "played": 8,
           "club": false
         },
         {
-          "position": 8,
-          "team": "Tinteniac Combourg HBC 2",
+          "position": 9,
+          "team": "CSAL PAIMPOL HB1",
           "points": 14,
           "played": 8,
           "club": false
         },
         {
-          "position": 9,
-          "team": "HBC HENANSAL ERQUY 1",
-          "points": 13,
-          "played": 7,
-          "club": false
-        },
-        {
           "position": 10,
-          "team": "CSAL PAIMPOL HB1",
-          "points": 13,
-          "played": 7,
+          "team": "Tinteniac Combourg HBC 2",
+          "points": 14,
+          "played": 8,
           "club": false
         },
         {
@@ -560,23 +560,23 @@
         },
         {
           "position": 8,
+          "team": "BAIE D'ARMOR HB - SG3",
+          "points": 14,
+          "played": 8,
+          "club": false
+        },
+        {
+          "position": 9,
           "team": "+16M TER ENTENTE COTE DE GRANIT ROSE 2",
           "points": 13,
           "played": 8,
           "club": false
         },
         {
-          "position": 9,
-          "team": "BAIE D'ARMOR HB - SG3",
-          "points": 11,
-          "played": 7,
-          "club": false
-        },
-        {
           "position": 10,
           "team": "Henansal-Erquy SM 2",
-          "points": 11,
-          "played": 7,
+          "points": 12,
+          "played": 8,
           "club": false
         },
         {
