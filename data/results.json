@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:16:26.321085+00:00",
+  "updatedAt": "2026-11-30T02:56:02.156928+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -180,6 +180,23 @@
           "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-masculin-territoriale-30542/poule-199969/rencontre-2771788/",
           "calendarStart": "2027-01-09",
           "calendarEnd": "2027-01-10"
+        },
+        {
+          "id": "2771791",
+          "category": "U18 garcons",
+          "group": "jeunes",
+          "date": null,
+          "home": "PLOUFRAGAN HANDBALL",
+          "away": "U18M TER ENTENTE DU TREGOR HB",
+          "homeTeamId": "1850521",
+          "awayTeamId": "1850518",
+          "homeScore": null,
+          "awayScore": null,
+          "clubSide": "home",
+          "played": false,
+          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-masculin-territoriale-30542/poule-199969/rencontre-2771791/",
+          "calendarStart": "2027-01-16",
+          "calendarEnd": "2027-01-17"
         }
       ]
     },
@@ -304,7 +321,25 @@
           "club": false
         }
       ],
-      "undatedMatches": []
+      "undatedMatches": [
+        {
+          "id": "2774938",
+          "category": "U13 filles",
+          "group": "jeunes",
+          "date": null,
+          "home": "PLOUFRAGAN HANDBALL",
+          "away": "BAIE D'ARMOR HB -13F2",
+          "homeTeamId": "1850843",
+          "awayTeamId": "1850842",
+          "homeScore": null,
+          "awayScore": null,
+          "clubSide": "home",
+          "played": false,
+          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-feminine-territoriale-30545/poule-200021/rencontre-2774938/",
+          "calendarStart": "2027-01-16",
+          "calendarEnd": "2027-01-17"
+        }
+      ]
     },
     {
       "label": "U15 filles",
@@ -393,6 +428,23 @@
           "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199634/rencontre-2773822/",
           "calendarStart": "2027-01-09",
           "calendarEnd": "2027-01-10"
+        },
+        {
+          "id": "2773826",
+          "category": "U15 filles",
+          "group": "jeunes",
+          "date": null,
+          "home": "U15F TER - ENT DU TREGOR HB 1",
+          "away": "PLOUFRAGAN HANDBALL",
+          "homeTeamId": "1851413",
+          "awayTeamId": "1851411",
+          "homeScore": null,
+          "awayScore": null,
+          "clubSide": "away",
+          "played": false,
+          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199634/rencontre-2773826/",
+          "calendarStart": "2027-01-16",
+          "calendarEnd": "2027-01-17"
         }
       ]
     },
@@ -611,6 +663,23 @@
           "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-2eme-division-territoriale-mas-p-12-30530/poule-192928/rencontre-2681086/",
           "calendarStart": "2027-01-09",
           "calendarEnd": "2027-01-10"
+        },
+        {
+          "id": "2681091",
+          "category": "Seniors masculins 2",
+          "group": "seniors-masculins",
+          "date": null,
+          "home": "HB.PELEMOIS",
+          "away": "PLOUFRAGAN HANDBALL",
+          "homeTeamId": "1815551",
+          "awayTeamId": "1815560",
+          "homeScore": null,
+          "awayScore": null,
+          "clubSide": "away",
+          "played": false,
+          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-2eme-division-territoriale-mas-p-12-30530/poule-192928/rencontre-2681091/",
+          "calendarStart": "2027-01-16",
+          "calendarEnd": "2027-01-17"
         }
       ]
     },
@@ -687,6 +756,23 @@
           "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200085/rencontre-2775521/",
           "calendarStart": "2027-01-09",
           "calendarEnd": "2027-01-10"
+        },
+        {
+          "id": "2775522",
+          "category": "U13 garcons",
+          "group": "jeunes",
+          "date": null,
+          "home": "PLOUFRAGAN HANDBALL 1",
+          "away": "HANDBALL BEAUSSAIS RANCE FREMUR",
+          "homeTeamId": "1851111",
+          "awayTeamId": "1851107",
+          "homeScore": null,
+          "awayScore": null,
+          "clubSide": "home",
+          "played": false,
+          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200085/rencontre-2775522/",
+          "calendarStart": "2027-01-16",
+          "calendarEnd": "2027-01-17"
         }
       ]
     },
@@ -753,7 +839,25 @@
           "club": false
         }
       ],
-      "undatedMatches": []
+      "undatedMatches": [
+        {
+          "id": "2775934",
+          "category": "U13 garcons",
+          "group": "jeunes",
+          "date": null,
+          "home": "PLOUFRAGAN HANDBALL 2",
+          "away": "LANNION HANDBALL 2",
+          "homeTeamId": "1851165",
+          "awayTeamId": "1851164",
+          "homeScore": null,
+          "awayScore": null,
+          "clubSide": "home",
+          "played": false,
+          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200093/rencontre-2775934/",
+          "calendarStart": "2027-01-16",
+          "calendarEnd": "2027-01-17"
+        }
+      ]
     },
     {
       "label": "U15 garcons",
@@ -840,6 +944,45 @@
     }
   ],
   "matches": [
+    {
+      "id": "2627192",
+      "category": "Seniors masculins 1",
+      "group": "seniors-masculins",
+      "date": "2027-01-17T14:00:00+01:00",
+      "home": "PLOUFRAGAN HANDBALL",
+      "away": "SC Mevennais handball",
+      "homeTeamId": "1815505",
+      "awayTeamId": "1815514",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "home",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-1ere-division-territoriale-masculine-30529/poule-190425/rencontre-2627192/"
+    },
+    {
+      "id": "2625982",
+      "category": "Seniors feminines",
+      "group": "seniors-feminines",
+      "date": "2027-01-16T21:00:00+01:00",
+      "home": "PSM HANDBALL",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1815413",
+      "awayTeamId": "1815412",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-1ere-division-territoriale-feminine-p-10-30525/poule-190429/rencontre-2625982/",
+      "venue": {
+        "name": "SALLE JEAN COULON",
+        "street": "PLEYBER CHRIST",
+        "postalCode": "29410",
+        "city": "PLEYBER CHRIST",
+        "latitude": "48.50372",
+        "longitude": "-3.87499",
+        "source": "FFHandball"
+      }
+    },
     {
       "id": "2627185",
       "category": "Seniors masculins 1",
@@ -1285,30 +1428,6 @@
       }
     },
     {
-      "id": "2772748",
-      "category": "U11 mixte",
-      "group": "jeunes",
-      "date": "2026-11-28T14:00:00+01:00",
-      "home": "U11M TER GUINGAMP / PLOUISY HB",
-      "away": "PLOUFRAGAN HANDBALL",
-      "homeTeamId": "1850043",
-      "awayTeamId": "1850045",
-      "homeScore": 50,
-      "awayScore": 12,
-      "clubSide": "away",
-      "played": true,
-      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200024/rencontre-2772748/",
-      "venue": {
-        "name": "SALLE CORVAISIER",
-        "street": "PARC DE KERGOZ",
-        "postalCode": "22200",
-        "city": "PABU",
-        "latitude": "48.56249",
-        "longitude": "-3.14006",
-        "source": "FFHandball"
-      }
-    },
-    {
       "id": "2775915",
       "category": "U13 garcons",
       "group": "jeunes",
@@ -1329,6 +1448,30 @@
         "city": "PLOUARET",
         "latitude": "48.60981",
         "longitude": "-3.46747",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2772748",
+      "category": "U11 mixte",
+      "group": "jeunes",
+      "date": "2026-11-28T14:00:00+01:00",
+      "home": "U11M TER GUINGAMP / PLOUISY HB",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1850043",
+      "awayTeamId": "1850045",
+      "homeScore": 50,
+      "awayScore": 12,
+      "clubSide": "away",
+      "played": true,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200024/rencontre-2772748/",
+      "venue": {
+        "name": "SALLE CORVAISIER",
+        "street": "PARC DE KERGOZ",
+        "postalCode": "22200",
+        "city": "PABU",
+        "latitude": "48.56249",
+        "longitude": "-3.14006",
         "source": "FFHandball"
       }
     },
