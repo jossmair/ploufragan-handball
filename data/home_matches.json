@@ -1,7 +1,7 @@
 {
   "source": "FFHandball",
   "season": "2026–2027",
-  "updatedAt": "2026-12-01T02:16:39.626279+00:00",
+  "updatedAt": "2026-12-01T22:43:23.773930+00:00",
   "matches": [
     {
       "id": "2627133",
@@ -205,6 +205,13 @@
       "date": "2026-12-12T21:00:00+01:00",
       "opponent": "HBC HENANSAL ERQUY 1",
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-1ere-division-territoriale-masculine-30529/poule-190425/rencontre-2627180/"
+    },
+    {
+      "id": "2799425",
+      "category": "U11 mixte",
+      "date": "2026-12-13T11:00:00+01:00",
+      "opponent": "ARMOR CLUB DE LA MOTTE",
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200024/rencontre-2799425/"
     },
     {
       "id": "2681081",

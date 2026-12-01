@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:15:14.901475+00:00",
+  "updatedAt": "2026-12-01T22:42:11.062598+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -256,25 +256,7 @@
           "club": true
         }
       ],
-      "undatedMatches": [
-        {
-          "id": "2799425",
-          "category": "U11 mixte",
-          "group": "jeunes",
-          "date": null,
-          "home": "PLOUFRAGAN HANDBALL",
-          "away": "ARMOR CLUB DE LA MOTTE",
-          "homeTeamId": "1850045",
-          "awayTeamId": "1850046",
-          "homeScore": null,
-          "awayScore": null,
-          "clubSide": "home",
-          "played": false,
-          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200024/rencontre-2799425/",
-          "calendarStart": "2026-12-12",
-          "calendarEnd": "2026-12-13"
-        }
-      ]
+      "undatedMatches": []
     },
     {
       "label": "U13 filles",
@@ -1070,6 +1052,21 @@
       "clubSide": "home",
       "played": false,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-2eme-division-territoriale-mas-p-12-30530/poule-192928/rencontre-2681081/"
+    },
+    {
+      "id": "2799425",
+      "category": "U11 mixte",
+      "group": "jeunes",
+      "date": "2026-12-13T11:00:00+01:00",
+      "home": "PLOUFRAGAN HANDBALL",
+      "away": "ARMOR CLUB DE LA MOTTE",
+      "homeTeamId": "1850045",
+      "awayTeamId": "1850046",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "home",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200024/rencontre-2799425/"
     },
     {
       "id": "2627180",
