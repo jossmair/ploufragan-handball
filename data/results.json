@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:42:11.062598+00:00",
+  "updatedAt": "2026-12-04T01:09:05.291225+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -215,21 +215,21 @@
       "standings": [
         {
           "position": 1,
+          "team": "GOELO HANDBALL CLUB",
+          "points": 10,
+          "played": 4,
+          "club": false
+        },
+        {
+          "position": 2,
           "team": "BAIE D'ARMOR HB -11G1",
           "points": 9,
           "played": 3,
           "club": false
         },
         {
-          "position": 2,
-          "team": "ARMOR CLUB DE LA MOTTE",
-          "points": 7,
-          "played": 3,
-          "club": false
-        },
-        {
           "position": 3,
-          "team": "GOELO HANDBALL CLUB",
+          "team": "ARMOR CLUB DE LA MOTTE",
           "points": 7,
           "played": 3,
           "club": false
@@ -252,7 +252,7 @@
           "position": 6,
           "team": "PLOUFRAGAN HANDBALL",
           "points": 3,
-          "played": 3,
+          "played": 4,
           "club": true
         }
       ],
@@ -905,25 +905,7 @@
           "club": false
         }
       ],
-      "undatedMatches": [
-        {
-          "id": "2777465",
-          "category": "U15 garcons",
-          "group": "jeunes",
-          "date": null,
-          "home": "U15M TER - ENTENTE DU TREGOR HB3 - LOUANNEC",
-          "away": "PLOUFRAGAN HANDBALL",
-          "homeTeamId": "1851362",
-          "awayTeamId": "1851364",
-          "homeScore": null,
-          "awayScore": null,
-          "clubSide": "away",
-          "played": false,
-          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-199950/rencontre-2777465/",
-          "calendarStart": "2027-01-09",
-          "calendarEnd": "2027-01-10"
-        }
-      ]
+      "undatedMatches": []
     }
   ],
   "matches": [
@@ -1011,6 +993,30 @@
         "city": "PLOEUC SUR LIE",
         "latitude": "48.34623",
         "longitude": "-2.75342",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2777465",
+      "category": "U15 garcons",
+      "group": "jeunes",
+      "date": "2027-01-09T16:15:00+01:00",
+      "home": "U15M TER - ENTENTE DU TREGOR HB3 - LOUANNEC",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1851362",
+      "awayTeamId": "1851364",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-199950/rencontre-2777465/",
+      "venue": {
+        "name": "complexe sportif le carpont",
+        "street": "RUE DES ECOLES",
+        "postalCode": "22700",
+        "city": "LOUANNEC",
+        "latitude": "48.7932",
+        "longitude": "-3.41169",
         "source": "FFHandball"
       }
     },
@@ -1326,10 +1332,10 @@
       "away": "PLOUFRAGAN HANDBALL",
       "homeTeamId": "1850042",
       "awayTeamId": "1850045",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 10,
+      "awayScore": "FO",
       "clubSide": "away",
-      "played": false,
+      "played": true,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200024/rencontre-2799422/",
       "venue": {
         "name": "SALLE PASS'SPORT",
