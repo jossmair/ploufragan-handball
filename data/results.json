@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:54:06.277922+00:00",
+  "updatedAt": "2026-12-04T23:17:01.969499+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -724,23 +724,6 @@
       ],
       "undatedMatches": [
         {
-          "id": "2775521",
-          "category": "U13 garcons",
-          "group": "jeunes",
-          "date": null,
-          "home": "OC MONTAUBAN",
-          "away": "PLOUFRAGAN HANDBALL 1",
-          "homeTeamId": "1851110",
-          "awayTeamId": "1851111",
-          "homeScore": null,
-          "awayScore": null,
-          "clubSide": "away",
-          "played": false,
-          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200085/rencontre-2775521/",
-          "calendarStart": "2027-01-09",
-          "calendarEnd": "2027-01-10"
-        },
-        {
           "id": "2775522",
           "category": "U13 garcons",
           "group": "jeunes",
@@ -969,6 +952,30 @@
         "city": "CAVAN",
         "latitude": "48.67609",
         "longitude": "-3.35083",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2775521",
+      "category": "U13 garcons",
+      "group": "jeunes",
+      "date": "2027-01-10T15:15:00+01:00",
+      "home": "OC MONTAUBAN",
+      "away": "PLOUFRAGAN HANDBALL 1",
+      "homeTeamId": "1851110",
+      "awayTeamId": "1851111",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200085/rencontre-2775521/",
+      "venue": {
+        "name": "SALLE E. HAMON",
+        "street": "MONTAUBAN",
+        "postalCode": "35360",
+        "city": "MONTAUBAN DE BRETAGNE",
+        "latitude": "48.20068",
+        "longitude": "-2.05172",
         "source": "FFHandball"
       }
     },
