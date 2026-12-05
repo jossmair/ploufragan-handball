@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:17:01.969499+00:00",
+  "updatedAt": "2026-12-05T16:15:10.631845+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -281,8 +281,8 @@
         {
           "position": 2,
           "team": "ALS PLOUAGAT 2",
-          "points": 4,
-          "played": 2,
+          "points": 6,
+          "played": 3,
           "club": false
         },
         {
@@ -294,24 +294,24 @@
         },
         {
           "position": 4,
+          "team": "PLOUFRAGAN HANDBALL",
+          "points": 4,
+          "played": 3,
+          "club": true
+        },
+        {
+          "position": 5,
           "team": "BAIE D'ARMOR HB -13F2",
           "points": 3,
           "played": 1,
           "club": false
         },
         {
-          "position": 5,
+          "position": 6,
           "team": "HB PELEMOIS",
           "points": 3,
           "played": 1,
           "club": false
-        },
-        {
-          "position": 6,
-          "team": "PLOUFRAGAN HANDBALL",
-          "points": 2,
-          "played": 2,
-          "club": true
         },
         {
           "position": 7,
@@ -377,38 +377,38 @@
         },
         {
           "position": 4,
+          "team": "U15F HENANSAL ERQUY",
+          "points": 5,
+          "played": 3,
+          "club": false
+        },
+        {
+          "position": 5,
           "team": "USMB LOUARGAT",
           "points": 4,
           "played": 2,
           "club": false
         },
         {
-          "position": 5,
+          "position": 6,
           "team": "BAIE D'ARMOR HB - 15F2",
           "points": 4,
           "played": 2,
           "club": false
         },
         {
-          "position": 6,
+          "position": 7,
+          "team": "PLOUFRAGAN HANDBALL",
+          "points": 3,
+          "played": 3,
+          "club": true
+        },
+        {
+          "position": 8,
           "team": "CSAL PAIMPOL HB 2",
           "points": 2,
           "played": 2,
           "club": false
-        },
-        {
-          "position": 7,
-          "team": "U15F HENANSAL ERQUY",
-          "points": 2,
-          "played": 2,
-          "club": false
-        },
-        {
-          "position": 8,
-          "team": "PLOUFRAGAN HANDBALL",
-          "points": 2,
-          "played": 2,
-          "club": true
         }
       ],
       "undatedMatches": [
@@ -1387,10 +1387,10 @@
       "away": "PLOUFRAGAN HANDBALL",
       "homeTeamId": "1850841",
       "awayTeamId": "1850843",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 22,
+      "awayScore": 22,
       "clubSide": "away",
-      "played": false,
+      "played": true,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-feminine-territoriale-30545/poule-200021/rencontre-2774924/",
       "venue": {
         "name": "SALLE OMNISPORTS",
@@ -1411,10 +1411,10 @@
       "away": "U15F HENANSAL ERQUY",
       "homeTeamId": "1851411",
       "awayTeamId": "1851416",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 25,
+      "awayScore": 27,
       "clubSide": "home",
-      "played": false,
+      "played": true,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199634/rencontre-2773814/"
     },
     {
