@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:09:39.962878+00:00",
+  "updatedAt": "2026-12-06T21:15:00.629946+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -222,16 +222,16 @@
         },
         {
           "position": 2,
-          "team": "GOELO HANDBALL CLUB",
+          "team": "ARMOR CLUB DE LA MOTTE",
           "points": 10,
           "played": 4,
           "club": false
         },
         {
           "position": 3,
-          "team": "ARMOR CLUB DE LA MOTTE",
-          "points": 7,
-          "played": 3,
+          "team": "GOELO HANDBALL CLUB",
+          "points": 10,
+          "played": 4,
           "club": false
         },
         {
@@ -245,7 +245,7 @@
           "position": 5,
           "team": "U11 MIXTE CAVAN HBC",
           "points": 5,
-          "played": 3,
+          "played": 4,
           "club": false
         },
         {
@@ -356,23 +356,23 @@
       "standings": [
         {
           "position": 1,
-          "team": "U15F TER - ENT DU TREGOR HB 1",
+          "team": "PLOEUC HAND",
           "points": 9,
           "played": 3,
           "club": false
         },
         {
           "position": 2,
-          "team": "U15F TER - PLOUISY - GUINGAMP HB",
+          "team": "U15F TER - ENT DU TREGOR HB 1",
           "points": 9,
           "played": 3,
           "club": false
         },
         {
           "position": 3,
-          "team": "PLOEUC HAND",
-          "points": 6,
-          "played": 2,
+          "team": "U15F TER - PLOUISY - GUINGAMP HB",
+          "points": 9,
+          "played": 3,
           "club": false
         },
         {
@@ -406,8 +406,8 @@
         {
           "position": 8,
           "team": "CSAL PAIMPOL HB 2",
-          "points": 2,
-          "played": 2,
+          "points": 3,
+          "played": 3,
           "club": false
         }
       ],
@@ -581,24 +581,24 @@
         },
         {
           "position": 6,
+          "team": "BAIE D'ARMOR HB - SG3",
+          "points": 17,
+          "played": 9,
+          "club": false
+        },
+        {
+          "position": 7,
           "team": "MENE MERDRIGNAC HANDBALL 1",
           "points": 16,
           "played": 9,
           "club": false
         },
         {
-          "position": 7,
+          "position": 8,
           "team": "PLOUFRAGAN HANDBALL",
           "points": 16,
           "played": 9,
           "club": true
-        },
-        {
-          "position": 8,
-          "team": "BAIE D'ARMOR HB - SG3",
-          "points": 14,
-          "played": 8,
-          "club": false
         },
         {
           "position": 9,
@@ -624,8 +624,8 @@
         {
           "position": 12,
           "team": "AL VX MARCHE PLOUARET HB",
-          "points": 10,
-          "played": 8,
+          "points": 11,
+          "played": 9,
           "club": false
         }
       ],
