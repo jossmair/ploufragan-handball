@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:20:37.817743+00:00",
+  "updatedAt": "2026-12-08T02:06:06.101992+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -87,25 +87,7 @@
           "club": false
         }
       ],
-      "undatedMatches": [
-        {
-          "id": "2625979",
-          "category": "Seniors feminines",
-          "group": "seniors-feminines",
-          "date": null,
-          "home": "PLOUVORN HB 2",
-          "away": "PLOUFRAGAN HANDBALL",
-          "homeTeamId": "1815415",
-          "awayTeamId": "1815412",
-          "homeScore": null,
-          "awayScore": null,
-          "clubSide": "away",
-          "played": false,
-          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-1ere-division-territoriale-feminine-p-10-30525/poule-190429/rencontre-2625979/",
-          "calendarStart": "2027-01-09",
-          "calendarEnd": "2027-01-10"
-        }
-      ]
+      "undatedMatches": []
     },
     {
       "label": "U18 garcons",
@@ -976,6 +958,30 @@
         "city": "MONTAUBAN DE BRETAGNE",
         "latitude": "48.20068",
         "longitude": "-2.05172",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2625979",
+      "category": "Seniors feminines",
+      "group": "seniors-feminines",
+      "date": "2027-01-09T19:00:00+01:00",
+      "home": "PLOUVORN HB 2",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1815415",
+      "awayTeamId": "1815412",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-1ere-division-territoriale-feminine-p-10-30525/poule-190429/rencontre-2625979/",
+      "venue": {
+        "name": "SALLE DE BEL AIR",
+        "street": "RUE BEL AIR",
+        "postalCode": "29420",
+        "city": "PLOUVORN",
+        "latitude": "48.57845",
+        "longitude": "-4.03625",
         "source": "FFHandball"
       }
     },
