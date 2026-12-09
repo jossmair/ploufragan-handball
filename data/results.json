@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:06:06.101992+00:00",
+  "updatedAt": "2026-12-09T01:53:00.517648+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -613,23 +613,6 @@
       ],
       "undatedMatches": [
         {
-          "id": "2681086",
-          "category": "Seniors masculins 2",
-          "group": "seniors-masculins",
-          "date": null,
-          "home": "MENE MERDRIGNAC HANDBALL 1",
-          "away": "PLOUFRAGAN HANDBALL",
-          "homeTeamId": "1815553",
-          "awayTeamId": "1815560",
-          "homeScore": null,
-          "awayScore": null,
-          "clubSide": "away",
-          "played": false,
-          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-2eme-division-territoriale-mas-p-12-30530/poule-192928/rencontre-2681086/",
-          "calendarStart": "2027-01-09",
-          "calendarEnd": "2027-01-10"
-        },
-        {
           "id": "2681091",
           "category": "Seniors masculins 2",
           "group": "seniors-masculins",
@@ -982,6 +965,30 @@
         "city": "PLOUVORN",
         "latitude": "48.57845",
         "longitude": "-4.03625",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2681086",
+      "category": "Seniors masculins 2",
+      "group": "seniors-masculins",
+      "date": "2027-01-09T19:00:00+01:00",
+      "home": "MENE MERDRIGNAC HANDBALL 1",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1815553",
+      "awayTeamId": "1815560",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-2eme-division-territoriale-mas-p-12-30530/poule-192928/rencontre-2681086/",
+      "venue": {
+        "name": "SOS DE PLESSALA",
+        "street": "RUE DE LA GRANDE CLOTURE",
+        "postalCode": "22330",
+        "city": "PLESSALA",
+        "latitude": "48.27295",
+        "longitude": "-2.61824",
         "source": "FFHandball"
       }
     },
