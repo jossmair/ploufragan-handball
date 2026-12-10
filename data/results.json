@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:57:39.524673+00:00",
+  "updatedAt": "2026-12-10T08:51:50.785633+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -858,6 +858,30 @@
   ],
   "matches": [
     {
+      "id": "2773818",
+      "category": "U15 filles",
+      "group": "jeunes",
+      "date": "2027-02-06T14:45:00+01:00",
+      "home": "CSAL PAIMPOL HB 2",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1851415",
+      "awayTeamId": "1851411",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199634/rencontre-2773818/",
+      "venue": {
+        "name": "SALLE KERRAOUL",
+        "street": "RUE HENT KERVIK",
+        "postalCode": "22500",
+        "city": "PAIMPOL",
+        "latitude": "48.78379",
+        "longitude": "-3.05994",
+        "source": "FFHandball"
+      }
+    },
+    {
       "id": "2627192",
       "category": "Seniors masculins 1",
       "group": "seniors-masculins",
@@ -1138,30 +1162,6 @@
       "clubSide": "home",
       "played": false,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-199950/rencontre-2777460/"
-    },
-    {
-      "id": "2773818",
-      "category": "U15 filles",
-      "group": "jeunes",
-      "date": "2026-12-12T16:30:00+01:00",
-      "home": "CSAL PAIMPOL HB 2",
-      "away": "PLOUFRAGAN HANDBALL",
-      "homeTeamId": "1851415",
-      "awayTeamId": "1851411",
-      "homeScore": null,
-      "awayScore": null,
-      "clubSide": "away",
-      "played": false,
-      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199634/rencontre-2773818/",
-      "venue": {
-        "name": "SALLE KERRAOUL",
-        "street": "RUE HENT KERVIK",
-        "postalCode": "22500",
-        "city": "PAIMPOL",
-        "latitude": "48.78379",
-        "longitude": "-3.05994",
-        "source": "FFHandball"
-      }
     },
     {
       "id": "2775518",
