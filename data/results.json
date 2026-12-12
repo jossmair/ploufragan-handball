@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:34:19.006334+00:00",
+  "updatedAt": "2026-12-12T14:41:16.483025+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -219,15 +219,15 @@
         {
           "position": 4,
           "team": "U11M TER GUINGAMP / PLOUISY HB",
-          "points": 6,
-          "played": 4,
+          "points": 9,
+          "played": 5,
           "club": false
         },
         {
           "position": 5,
           "team": "U11 MIXTE CAVAN HBC",
-          "points": 5,
-          "played": 4,
+          "points": 6,
+          "played": 5,
           "club": false
         },
         {
