@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:59:44.099775+00:00",
+  "updatedAt": "2026-12-13T05:44:55.249184+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -18,16 +18,16 @@
       "standings": [
         {
           "position": 1,
-          "team": "PSM HANDBALL",
-          "points": 22,
+          "team": "GOELO HBC",
+          "points": 23,
           "played": 8,
           "club": false
         },
         {
           "position": 2,
-          "team": "GOELO HBC",
-          "points": 20,
-          "played": 7,
+          "team": "PSM HANDBALL",
+          "points": 22,
+          "played": 8,
           "club": false
         },
         {
@@ -60,16 +60,16 @@
         },
         {
           "position": 7,
-          "team": "PLOUDIRY SIZUN HB 2",
+          "team": "+16F TER PLESTIN BELLE-ISLE HANDBALL",
           "points": 12,
-          "played": 8,
+          "played": 6,
           "club": false
         },
         {
           "position": 8,
-          "team": "+16F TER PLESTIN BELLE-ISLE HANDBALL",
-          "points": 11,
-          "played": 5,
+          "team": "PLOUDIRY SIZUN HB 2",
+          "points": 12,
+          "played": 8,
           "club": false
         },
         {
@@ -105,15 +105,15 @@
         {
           "position": 1,
           "team": "CSAL PAIMPOL HB - 18G",
-          "points": 9,
-          "played": 3,
+          "points": 12,
+          "played": 4,
           "club": false
         },
         {
           "position": 2,
           "team": "PLOEUC HAND",
-          "points": 9,
-          "played": 3,
+          "points": 10,
+          "played": 4,
           "club": false
         },
         {
@@ -429,50 +429,50 @@
         {
           "position": 1,
           "team": "+16M TER EMERAUDE 2 DOL",
-          "points": 25,
-          "played": 9,
+          "points": 27,
+          "played": 10,
           "club": false
         },
         {
           "position": 2,
-          "team": "PLOEUC HAND",
+          "team": "Pays de dinan handball club",
           "points": 25,
           "played": 10,
           "club": false
         },
         {
           "position": 3,
+          "team": "PLOEUC HAND",
+          "points": 25,
+          "played": 10,
+          "club": false
+        },
+        {
+          "position": 4,
           "team": "AL CANCALE",
           "points": 24,
           "played": 10,
           "club": false
         },
         {
-          "position": 4,
-          "team": "Pays de dinan handball club",
-          "points": 23,
-          "played": 9,
-          "club": false
-        },
-        {
           "position": 5,
-          "team": "HANDBALL BEAUSSAIS RANCE FREMUR 1",
-          "points": 18,
+          "team": "HBC HENANSAL ERQUY 1",
+          "points": 21,
           "played": 10,
           "club": false
         },
         {
           "position": 6,
           "team": "PLOUFRAGAN HANDBALL",
-          "points": 18,
-          "played": 9,
+          "points": 19,
+          "played": 10,
           "club": true
         },
         {
           "position": 7,
-          "team": "HBC HENANSAL ERQUY 1",
+          "team": "HANDBALL BEAUSSAIS RANCE FREMUR 1",
           "points": 18,
-          "played": 9,
+          "played": 10,
           "club": false
         },
         {
@@ -542,15 +542,15 @@
         },
         {
           "position": 3,
-          "team": "PLOEUC HAND 2",
-          "points": 21,
-          "played": 9,
+          "team": "HB.PELEMOIS",
+          "points": 22,
+          "played": 10,
           "club": false
         },
         {
           "position": 4,
-          "team": "HB.PELEMOIS",
-          "points": 19,
+          "team": "PLOEUC HAND 2",
+          "points": 21,
           "played": 9,
           "club": false
         },
@@ -571,8 +571,8 @@
         {
           "position": 7,
           "team": "MENE MERDRIGNAC HANDBALL 1",
-          "points": 16,
-          "played": 9,
+          "points": 17,
+          "played": 10,
           "club": false
         },
         {
@@ -808,14 +808,14 @@
         },
         {
           "position": 4,
-          "team": "GUINGAMP HB 3",
+          "team": "GOELO HANDBALL CLUB",
           "points": 5,
           "played": 3,
           "club": false
         },
         {
           "position": 5,
-          "team": "PLESTIN HB",
+          "team": "GUINGAMP HB 3",
           "points": 5,
           "played": 3,
           "club": false
@@ -823,15 +823,15 @@
         {
           "position": 6,
           "team": "H.B.Pelemois",
-          "points": 4,
-          "played": 2,
+          "points": 5,
+          "played": 3,
           "club": false
         },
         {
           "position": 7,
-          "team": "GOELO HANDBALL CLUB",
-          "points": 2,
-          "played": 2,
+          "team": "PLESTIN HB",
+          "points": 5,
+          "played": 3,
           "club": false
         }
       ],
@@ -1133,10 +1133,10 @@
       "away": "HBC HENANSAL ERQUY 1",
       "homeTeamId": "1815505",
       "awayTeamId": "1815507",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 27,
+      "awayScore": 40,
       "clubSide": "home",
-      "played": false,
+      "played": true,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-1ere-division-territoriale-masculine-30529/poule-190425/rencontre-2627180/"
     },
     {
