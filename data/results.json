@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:44:55.249184+00:00",
+  "updatedAt": "2026-12-13T13:28:24.185220+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -39,16 +39,16 @@
         },
         {
           "position": 4,
-          "team": "BAIE D'ARMOR HB - SF1",
-          "points": 15,
-          "played": 7,
+          "team": "ALS PLOUAGAT 3",
+          "points": 16,
+          "played": 8,
           "club": false
         },
         {
           "position": 5,
-          "team": "ALS PLOUAGAT 3",
-          "points": 13,
-          "played": 7,
+          "team": "BAIE D'ARMOR HB - SF1",
+          "points": 16,
+          "played": 8,
           "club": false
         },
         {
@@ -198,22 +198,22 @@
         {
           "position": 1,
           "team": "BAIE D'ARMOR HB -11G1",
-          "points": 12,
-          "played": 4,
+          "points": 15,
+          "played": 5,
           "club": false
         },
         {
           "position": 2,
           "team": "ARMOR CLUB DE LA MOTTE",
-          "points": 10,
-          "played": 4,
+          "points": 13,
+          "played": 5,
           "club": false
         },
         {
           "position": 3,
           "team": "GOELO HANDBALL CLUB",
-          "points": 10,
-          "played": 4,
+          "points": 11,
+          "played": 5,
           "club": false
         },
         {
@@ -233,8 +233,8 @@
         {
           "position": 6,
           "team": "PLOUFRAGAN HANDBALL",
-          "points": 3,
-          "played": 4,
+          "points": 4,
+          "played": 5,
           "club": true
         }
       ],
@@ -359,23 +359,23 @@
         },
         {
           "position": 4,
+          "team": "BAIE D'ARMOR HB - 15F2",
+          "points": 8,
+          "played": 4,
+          "club": false
+        },
+        {
+          "position": 5,
           "team": "USMB LOUARGAT",
           "points": 6,
           "played": 4,
           "club": false
         },
         {
-          "position": 5,
-          "team": "BAIE D'ARMOR HB - 15F2",
-          "points": 5,
-          "played": 3,
-          "club": false
-        },
-        {
           "position": 6,
           "team": "U15F HENANSAL ERQUY",
-          "points": 5,
-          "played": 3,
+          "points": 6,
+          "played": 4,
           "club": false
         },
         {
@@ -564,8 +564,8 @@
         {
           "position": 6,
           "team": "BAIE D'ARMOR HB - SG3",
-          "points": 17,
-          "played": 9,
+          "points": 18,
+          "played": 10,
           "club": false
         },
         {
@@ -584,21 +584,21 @@
         },
         {
           "position": 9,
+          "team": "+16M TER ENTENTE DU TREGOR HB (D2)",
+          "points": 16,
+          "played": 10,
+          "club": false
+        },
+        {
+          "position": 10,
           "team": "+16M TER ENTENTE COTE DE GRANIT ROSE 2",
           "points": 14,
           "played": 9,
           "club": false
         },
         {
-          "position": 10,
-          "team": "Henansal-Erquy SM 2",
-          "points": 13,
-          "played": 9,
-          "club": false
-        },
-        {
           "position": 11,
-          "team": "+16M TER ENTENTE DU TREGOR HB (D2)",
+          "team": "Henansal-Erquy SM 2",
           "points": 13,
           "played": 9,
           "club": false
@@ -1118,10 +1118,10 @@
       "away": "ARMOR CLUB DE LA MOTTE",
       "homeTeamId": "1850045",
       "awayTeamId": "1850046",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 13,
+      "awayScore": 25,
       "clubSide": "home",
-      "played": false,
+      "played": true,
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200024/rencontre-2799425/"
     },
     {
