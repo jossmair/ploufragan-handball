@@ -244,7 +244,7 @@ test('club bureau and educator lead a balanced desktop organisation',async({page
   expect(await page.locator('.org-chart').evaluate(e=>getComputedStyle(e).backgroundImage)).toContain('ermines.svg');
   if(width>=1024){
    expect(staff.y).toBeCloseTo(office.y,0);expect(staff.height).toBeCloseTo(office.height,0);expect(staff.x).toBeGreaterThan(office.x+office.width);
-   expect(chart.width).toBeLessThanOrEqual(1240);expect(chart.height).toBeLessThan(1450);
+   expect(chart.width).toBeLessThanOrEqual(1240);expect(chart.height).toBeLessThan(1650); // Includes the new civic-service card.
    const portrait=await page.locator('.staff-portrait').boundingBox();expect(portrait.width/staff.width).toBeGreaterThan(.38);expect(portrait.height).toBeGreaterThanOrEqual(360);
    const teams=await page.locator('.org-sponsor,.org-comm,.org-buvette,.org-boutik').evaluateAll(es=>es.map(e=>e.getBoundingClientRect().y));
    expect(teams[0]).toBeCloseTo(teams[1],0);expect(teams[2]).toBeCloseTo(teams[3],0);expect(teams[2]).toBeGreaterThan(teams[0]);
