@@ -4,7 +4,7 @@
       "label": "Baby Hand",
       "gender": "mixte",
       "age": "3 à 5 ans",
-      "publicIntro": "Pour les enfants de 3 à 5 ans. Jeux et motricité avec David, Clara, Erwan et Raph, le mercredi à Trégueux et le samedi à Hoëdic.",
+      "publicIntro": "Pour les enfants de 3 à 5 ans. Jeux et motricité avec David, Clara, Erwan et Raphael Azevedo Mesquita, le mercredi à Trégueux et le samedi à Hoëdic.",
       "training": [
         {
           "day": "Mercredi",
@@ -19,7 +19,7 @@
       ],
       "staff": {
         "role": "Encadrants",
-        "names": "David (salarié du club), Clara, Erwan et Raph"
+        "names": "David (salarié du club), Clara, Erwan et Raphael Azevedo Mesquita"
       },
       "landing": {
         "title": "BABY<br>HAND",
@@ -50,7 +50,7 @@
           "role": "encadrant Baby Hand"
         },
         {
-          "name": "Raph",
+          "name": "Raphael Azevedo Mesquita",
           "src": "assets/club/cartes/raph-baby-hand.webp",
           "role": "encadrant Baby Hand"
         }
