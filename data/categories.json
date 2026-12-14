@@ -4,7 +4,7 @@
       "label": "Baby Hand",
       "gender": "mixte",
       "age": "3 à 5 ans",
-      "publicIntro": "Pour les enfants de 3 à 5 ans. Jeux et motricité avec David, Clara et Erwan, le mercredi à Trégueux et le samedi à Hoëdic.",
+      "publicIntro": "Pour les enfants de 3 à 5 ans. Jeux et motricité avec David, Clara, Erwan et Raph, le mercredi à Trégueux et le samedi à Hoëdic.",
       "training": [
         {
           "day": "Mercredi",
@@ -19,7 +19,7 @@
       ],
       "staff": {
         "role": "Encadrants",
-        "names": "David (salarié du club), Clara et Erwan"
+        "names": "David (salarié du club), Clara, Erwan et Raph"
       },
       "landing": {
         "title": "BABY<br>HAND",
@@ -47,6 +47,11 @@
         {
           "name": "Erwan Rouxel",
           "src": "assets/club/cartes/erwan-u15-garcons.webp",
+          "role": "encadrant Baby Hand"
+        },
+        {
+          "name": "Raph",
+          "src": "assets/club/cartes/raph-baby-hand.webp",
           "role": "encadrant Baby Hand"
         }
       ]

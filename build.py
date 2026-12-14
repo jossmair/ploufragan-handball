@@ -861,7 +861,7 @@ def team_training(schedule_group, schedule_name=None, staff_key=None):
         people = ''
         for index, entry in enumerate(entries):
             if entry.get("src"):
-                first, last = entry["name"].rsplit(" ", 1)
+                first, last = entry["name"].rsplit(" ", 1) if " " in entry["name"] else (entry["name"], "")
                 card = org_person_card(first, last, f"training-{staff_key or schedule_group}-{index}", [(entry["src"], entry["name"] + ", " + entry["role"], 512, 768)], secret=staff_key == "u18-garcons" and entry["name"] == "Nathan Raoult")
                 people += f'<div class="org-coach-entry" data-org-coach>{card}</div>'
             else:
@@ -921,7 +921,7 @@ def team_detail(slug, name, schedule_group, schedule_name=None, teams=None):
 
 CATEGORY_VALUE_COPY = {
     "baby-hand": ("GRANDIR EN BOUGEANT", "DES JEUX POUR BOUGER",
-                  "Les séances prennent la forme de jeux : parcours, ballons et histoires de chevaliers ou de dinosaures. David, Clara et Erwan accompagnent les enfants dans ces activités."),
+                  "Les séances prennent la forme de jeux : parcours, ballons et histoires de chevaliers ou de dinosaures. David, Clara, Erwan et Raph accompagnent les enfants dans ces activités."),
     "ecole-de-hand": ("APPRENDRE EN S’AMUSANT", "LES PREMIERS GESTES DU HANDBALL",
                       "Avec Olivier Beaux, les enfants découvrent les passes, les tirs et les règles à travers des jeux et de petits matchs. Contactez le club pour venir essayer."),
 }
@@ -1481,6 +1481,7 @@ staff_section='''<div id="club-david" class="staff-section" aria-labelledby="sta
 # Keep the bureau and educator adjacent in both reading and visual order.
 org_office = re.search(r'<article class="org-card org-office".*?</article>', org_chart, re.S).group(0)
 org_chart = org_chart.replace(org_office, '')
+org_chart = org_chart[:-6] + '<article class="org-card org-service-civique" data-reveal><h3>SERVICE CIVIQUE 2026–2027</h3><ul><li class="org-coach-entry" data-org-coach>' + org_person_card("Raph", "", "raph-service-civique", [("assets/club/cartes/raph-service-civique.webp", "Raph, service civique 2026–2027", 640, 960)]) + '</li></ul></article></div>'
 org_chart = org_chart.replace('aria-label="Organigramme du Ploufragan Handball">', 'aria-label="Organigramme du Ploufragan Handball">' + org_office + staff_section, 1)
 
 club_heading = f'''<header class="page-heading container club-page-heading" data-reveal><nav class="breadcrumb" aria-label="Fil d’Ariane"><a href="/">Accueil</a><span aria-hidden="true">/</span><span aria-current="page">Le club</span></nav><div class="club-heading-copy"><p class="eyebrow">PLOUFRAGAN HANDBALL <span>{SEASON_DISPLAY}</span></p><h1>LE <em>CLUB</em></h1><div class="club-heading-summary"><p>Le PHB accueille les enfants dès 3 ans, les équipes jeunes, les seniors et un groupe loisirs. Retrouvez ici les personnes qui font vivre le club et les salles où nous nous entraînons.</p><div class="actions">{button('Consulter les équipes','equipes.html')}{button('Découvrir notre histoire','articles/histoire-ploufragan-handball.html',True)}</div></div></div><div class="club-heading-emblem"><img src="assets/logo-phb-club-320.webp" srcset="assets/logo-phb-club-320.webp 320w, assets/logo-phb-club-600.webp 600w, assets/logo-phb-club-v2.webp 900w" sizes="(max-width:520px) 130px, (max-width:850px) 200px, 280px" alt="Logo du Ploufragan Handball" width="900" height="900"></div></header>'''
