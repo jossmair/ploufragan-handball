@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:31:38.740192+00:00",
+  "updatedAt": "2026-12-23T19:02:01.744673+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -169,59 +169,77 @@
       "label": "U11 mixte",
       "group": "jeunes",
       "base": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/",
-      "poolId": "200024",
-      "pool": "U11MX BR HAUT PH2 - POULE 1",
-      "internalId": "1850045",
-      "teamId": "2228008",
-      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/equipe-2228008/",
-      "ranking": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-200024/classements/",
+      "poolId": "203631",
+      "pool": "U11MX 2DIV TER POULE 2",
+      "internalId": "2020360",
+      "teamId": "2248087",
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/equipe-2248087/",
+      "ranking": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-203631/classements/",
       "teamName": "PLOUFRAGAN HANDBALL",
-      "phaseStart": "2026-11-07",
+      "phaseStart": "2027-01-09",
       "standings": [
         {
           "position": 1,
-          "team": "BAIE D'ARMOR HB -11G1",
-          "points": 15,
-          "played": 5,
+          "team": "BAIE D'ARMOR HB -11G2",
+          "points": 0,
+          "played": 0,
           "club": false
         },
         {
           "position": 2,
-          "team": "ARMOR CLUB DE LA MOTTE",
-          "points": 13,
-          "played": 5,
+          "team": "U11M TER GUINGAMP / PLOUISY HB 1",
+          "points": 0,
+          "played": 0,
           "club": false
         },
         {
           "position": 3,
-          "team": "GOELO HANDBALL CLUB",
-          "points": 11,
-          "played": 5,
-          "club": false
+          "team": "PLOUFRAGAN HANDBALL",
+          "points": 0,
+          "played": 0,
+          "club": true
         },
         {
           "position": 4,
-          "team": "U11M TER GUINGAMP / PLOUISY HB",
-          "points": 9,
-          "played": 5,
+          "team": "PLOEUC HAND",
+          "points": 0,
+          "played": 0,
           "club": false
         },
         {
           "position": 5,
-          "team": "U11 MIXTE CAVAN HBC",
-          "points": 6,
-          "played": 5,
+          "team": "GOELO HANDBALL CLUB 1",
+          "points": 0,
+          "played": 0,
           "club": false
         },
         {
           "position": 6,
-          "team": "PLOUFRAGAN HANDBALL",
-          "points": 4,
-          "played": 5,
-          "club": true
+          "team": "U11 MIXTE TER - CAVAN HB CLUB 1",
+          "points": 0,
+          "played": 0,
+          "club": false
         }
       ],
-      "undatedMatches": []
+      "undatedMatches": [
+        {
+          "id": "2816349",
+          "category": "U11 mixte",
+          "group": "jeunes",
+          "date": null,
+          "home": "U11M TER GUINGAMP / PLOUISY HB 1",
+          "away": "PLOUFRAGAN HANDBALL",
+          "homeTeamId": "2020356",
+          "awayTeamId": "2020360",
+          "homeScore": null,
+          "awayScore": null,
+          "clubSide": "away",
+          "played": false,
+          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-203631/rencontre-2816349/",
+          "calendarStart": "2027-01-09",
+          "calendarEnd": "2027-01-10"
+        }
+      ]
     },
     {
       "label": "U13 filles",
@@ -358,25 +376,7 @@
           "club": false
         }
       ],
-      "undatedMatches": [
-        {
-          "id": "2773822",
-          "category": "U15 filles",
-          "group": "jeunes",
-          "date": null,
-          "home": "PLOUFRAGAN HANDBALL",
-          "away": "BAIE D'ARMOR HB - 15F2",
-          "homeTeamId": "1851411",
-          "awayTeamId": "1851414",
-          "homeScore": null,
-          "awayScore": null,
-          "clubSide": "home",
-          "played": false,
-          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199634/rencontre-2773822/",
-          "calendarStart": "2027-01-09",
-          "calendarEnd": "2027-01-10"
-        }
-      ]
+      "undatedMatches": []
     },
     {
       "label": "Seniors masculins 1",
@@ -940,6 +940,21 @@
       "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-feminine-territoriale-30545/poule-200021/rencontre-2774938/"
     },
     {
+      "id": "2816352",
+      "category": "U11 mixte",
+      "group": "jeunes",
+      "date": "2027-01-16T13:00:00+01:00",
+      "home": "PLOUFRAGAN HANDBALL",
+      "away": "U11 MIXTE TER - CAVAN HB CLUB 1",
+      "homeTeamId": "2020360",
+      "awayTeamId": "2020357",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "home",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-203631/rencontre-2816352/"
+    },
+    {
       "id": "2775521",
       "category": "U13 garcons",
       "group": "jeunes",
@@ -1058,6 +1073,21 @@
         "longitude": "-3.41169",
         "source": "FFHandball"
       }
+    },
+    {
+      "id": "2773822",
+      "category": "U15 filles",
+      "group": "jeunes",
+      "date": "2027-01-09T13:30:00+01:00",
+      "home": "PLOUFRAGAN HANDBALL",
+      "away": "BAIE D'ARMOR HB - 15F2",
+      "homeTeamId": "1851411",
+      "awayTeamId": "1851414",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "home",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199634/rencontre-2773822/"
     },
     {
       "id": "2771786",
