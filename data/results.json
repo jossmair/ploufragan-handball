@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:02:01.744673+00:00",
+  "updatedAt": "2026-12-24T11:33:10.726620+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -145,25 +145,7 @@
           "club": false
         }
       ],
-      "undatedMatches": [
-        {
-          "id": "2771788",
-          "category": "U18 garcons",
-          "group": "jeunes",
-          "date": null,
-          "home": "PLOUFRAGAN HANDBALL",
-          "away": "RGP U18M - MENE MERDRIGNAC / BROONS",
-          "homeTeamId": "1850521",
-          "awayTeamId": "1850520",
-          "homeScore": null,
-          "awayScore": null,
-          "clubSide": "home",
-          "played": false,
-          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-masculin-territoriale-30542/poule-199969/rencontre-2771788/",
-          "calendarStart": "2027-01-09",
-          "calendarEnd": "2027-01-10"
-        }
-      ]
+      "undatedMatches": []
     },
     {
       "label": "U11 mixte",
@@ -1073,6 +1055,21 @@
         "longitude": "-3.41169",
         "source": "FFHandball"
       }
+    },
+    {
+      "id": "2771788",
+      "category": "U18 garcons",
+      "group": "jeunes",
+      "date": "2027-01-09T15:30:00+01:00",
+      "home": "PLOUFRAGAN HANDBALL",
+      "away": "RGP U18M - MENE MERDRIGNAC / BROONS",
+      "homeTeamId": "1850521",
+      "awayTeamId": "1850520",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "home",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-masculin-territoriale-30542/poule-199969/rencontre-2771788/"
     },
     {
       "id": "2773822",
