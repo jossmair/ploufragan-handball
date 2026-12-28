@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:38:17.434235+00:00",
+  "updatedAt": "2026-12-28T06:44:21.738724+00:00",
   "season": "2026–2027",
   "source": "FFHandball",
   "teams": [
@@ -681,7 +681,25 @@
           "club": false
         }
       ],
-      "undatedMatches": []
+      "undatedMatches": [
+        {
+          "id": "2775937",
+          "category": "U13 garcons",
+          "group": "jeunes",
+          "date": null,
+          "home": "GUINGAMP HB 2",
+          "away": "PLOUFRAGAN HANDBALL 2",
+          "homeTeamId": "1851162",
+          "awayTeamId": "1851165",
+          "homeScore": null,
+          "awayScore": null,
+          "clubSide": "away",
+          "played": false,
+          "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200093/rencontre-2775937/",
+          "calendarStart": "2027-01-30",
+          "calendarEnd": "2027-01-31"
+        }
+      ]
     },
     {
       "label": "U15 garcons",
@@ -771,6 +789,204 @@
         "city": "PAIMPOL",
         "latitude": "48.78379",
         "longitude": "-3.05994",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2681096",
+      "category": "Seniors masculins 2",
+      "group": "seniors-masculins",
+      "date": "2027-01-31T10:00:00+01:00",
+      "home": "PLOEUC HAND 2",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1815550",
+      "awayTeamId": "1815560",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-2eme-division-territoriale-mas-p-12-30530/poule-192928/rencontre-2681096/",
+      "venue": {
+        "name": "SALLE DU COLLÈGE EUGÈNE GUILLEVIC",
+        "street": "RUE DU 19 MARS 1962",
+        "postalCode": "22150",
+        "city": "PLOEUC SUR LIE",
+        "latitude": "48.34623",
+        "longitude": "-2.75342",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2627199",
+      "category": "Seniors masculins 1",
+      "group": "seniors-masculins",
+      "date": "2027-01-30T20:00:00+01:00",
+      "home": "AL CANCALE",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1815512",
+      "awayTeamId": "1815505",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-1ere-division-territoriale-masculine-30529/poule-190425/rencontre-2627199/",
+      "venue": {
+        "name": "VALERIE NICOLAS",
+        "street": "RUE PIERRE DE COUBERTIN",
+        "postalCode": "35260",
+        "city": "CANCALE",
+        "latitude": "48.68074",
+        "longitude": "-1.8566",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2625988",
+      "category": "Seniors feminines",
+      "group": "seniors-feminines",
+      "date": "2027-01-30T19:00:00+01:00",
+      "home": "PLOUFRAGAN HANDBALL",
+      "away": "BAIE D'ARMOR HB - SF1",
+      "homeTeamId": "1815412",
+      "awayTeamId": "1815411",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "home",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/16-ans-1ere-division-territoriale-feminine-p-10-30525/poule-190429/rencontre-2625988/"
+    },
+    {
+      "id": "2775525",
+      "category": "U13 garcons",
+      "group": "jeunes",
+      "date": "2027-01-30T18:30:00+01:00",
+      "home": "U13 2 HENANSAL ERQUY",
+      "away": "PLOUFRAGAN HANDBALL 1",
+      "homeTeamId": "1851108",
+      "awayTeamId": "1851111",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-masculin-territoriale-30547/poule-200085/rencontre-2775525/",
+      "venue": {
+        "name": "SOS ERQUY",
+        "street": "4  RUE VILLE LOUIS",
+        "postalCode": "22430",
+        "city": "ERQUY",
+        "latitude": "48.62267",
+        "longitude": "-2.45511",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2777475",
+      "category": "U15 garcons",
+      "group": "jeunes",
+      "date": "2027-01-30T16:45:00+01:00",
+      "home": "GOELO HANDBALL CLUB",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1851365",
+      "awayTeamId": "1851364",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-masculin-territoriale-30548/poule-199950/rencontre-2777475/",
+      "venue": {
+        "name": "SALLE PASS'SPORT",
+        "street": "dixmude",
+        "postalCode": "22580",
+        "city": "PLOUHA",
+        "latitude": "48.67387",
+        "longitude": "-2.93279",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2773830",
+      "category": "U15 filles",
+      "group": "jeunes",
+      "date": "2027-01-30T16:30:00+01:00",
+      "home": "PLOUFRAGAN HANDBALL",
+      "away": "USMB LOUARGAT",
+      "homeTeamId": "1851411",
+      "awayTeamId": "1851412",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "home",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u15-feminine-territoriale-30549/poule-199634/rencontre-2773830/"
+    },
+    {
+      "id": "2771794",
+      "category": "U18 garcons",
+      "group": "jeunes",
+      "date": "2027-01-30T16:15:00+01:00",
+      "home": "CSAL PAIMPOL HB - 18G",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1850519",
+      "awayTeamId": "1850521",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u18-masculin-territoriale-30542/poule-199969/rencontre-2771794/",
+      "venue": {
+        "name": "SALLE KERRAOUL",
+        "street": "RUE HENT KERVIK",
+        "postalCode": "22500",
+        "city": "PAIMPOL",
+        "latitude": "48.78379",
+        "longitude": "-3.05994",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2816356",
+      "category": "U11 mixte",
+      "group": "jeunes",
+      "date": "2027-01-30T14:30:00+01:00",
+      "home": "PLOEUC HAND",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "2020355",
+      "awayTeamId": "2020360",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u11-mixte-territorial-30546/poule-203631/rencontre-2816356/",
+      "venue": {
+        "name": "SALLE DU COLLÈGE EUGÈNE GUILLEVIC",
+        "street": "RUE DU 19 MARS 1962",
+        "postalCode": "22150",
+        "city": "PLOEUC SUR LIE",
+        "latitude": "48.34623",
+        "longitude": "-2.75342",
+        "source": "FFHandball"
+      }
+    },
+    {
+      "id": "2774941",
+      "category": "U13 filles",
+      "group": "jeunes",
+      "date": "2027-01-23T14:00:00+01:00",
+      "home": "PLOEUC HAND",
+      "away": "PLOUFRAGAN HANDBALL",
+      "homeTeamId": "1850840",
+      "awayTeamId": "1850843",
+      "homeScore": null,
+      "awayScore": null,
+      "clubSide": "away",
+      "played": false,
+      "url": "https://www.ffhandball.fr/competitions/saison-2026-2027-22/regional/u13-feminine-territoriale-30545/poule-200021/rencontre-2774941/",
+      "venue": {
+        "name": "SALLE DU COLLÈGE EUGÈNE GUILLEVIC",
+        "street": "RUE DU 19 MARS 1962",
+        "postalCode": "22150",
+        "city": "PLOEUC SUR LIE",
+        "latitude": "48.34623",
+        "longitude": "-2.75342",
         "source": "FFHandball"
       }
     },
